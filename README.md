@@ -147,6 +147,12 @@ https://twitter.com/aviaryan123
 
 ## Indonesia 🇮🇩
 
+<img src="./avatars/mudiadamz" height="70px" width="70px" align="left" alt="" />
+
+**Adam Mudianto**\
+Topics: (Leading Software Builds, AI Agent Permissions, Parsing Indonesian Chat Messages)\
+https://github.com/mudiadamz
+
 ### Jakarta
 
 <img src="./avatars/fransallen" height="70px" width="70px" align="left" alt="" />
